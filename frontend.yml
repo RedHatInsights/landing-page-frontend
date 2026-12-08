@@ -17,6 +17,53 @@ objects:
       API:
         versions:
           - v1
+        specs:
+          - url: https://console.redhat.com/api/insights/v1/openapi.json
+            bundleLabels: [ansible, insights]
+          - url: https://console.redhat.com/api/inventory/v1/openapi.json
+            bundleLabels: [ansible, insights]
+          - url: https://console.redhat.com/api/playbook-dispatcher/v1/openapi.json
+            bundleLabels: [ansible, insights]
+          - url: https://console.redhat.com/api/remediations/v1/openapi.json
+            bundleLabels: [ansible, insights]
+          - url: https://console.redhat.com/api/insights-results-aggregator/v1/openapi.json
+            bundleLabels: [openshift]
+          - url: https://console.redhat.com/api/insights-results-aggregator/v2/openapi.json
+            bundleLabels: [openshift]
+          - url: https://console.redhat.com/api/gathering/v1/openapi.json
+            bundleLabels: [openshift]
+          - url: https://console.redhat.com/api/gathering/v2/openapi.json
+            bundleLabels: [openshift]
+          - url: https://console.redhat.com/api/ocp-vulnerability/v1/openapi.json
+            bundleLabels: [openshift]
+          - url: https://console.redhat.com/api/cost-management/v1/openapi.json
+            bundleLabels: [openshift]
+          - url: https://console.redhat.com/api/compliance/v2/openapi.json
+            bundleLabels: [insights]
+          - url: https://console.redhat.com/api/content-sources/v1/openapi.json
+            bundleLabels: [insights]
+          - url: https://console.redhat.com/api/image-builder/v1/openapi.json
+            bundleLabels: [insights]
+          - url: https://console.redhat.com/api/patch/v3/openapi.json
+            bundleLabels: [insights]
+          - url: https://console.redhat.com/api/roadmap/v1/openapi.json
+            bundleLabels: [insights]
+          - url: https://console.redhat.com/api/ros/v1/openapi.json
+            bundleLabels: [insights]
+          - url: https://console.redhat.com/api/vulnerability/v1/openapi.json
+            bundleLabels: [insights]
+          - url: https://console.redhat.com/api/malware-detection/v1/openapi.json
+            bundleLabels: [insights]
+          - url: https://console.redhat.com/api/rhsm-subscriptions/v1/openapi.json
+            bundleLabels: [subscriptions]
+          - url: https://console.redhat.com/api/rhsm-subscriptions/v2/openapi.json
+            bundleLabels: [subscriptions]
+          - url: https://console.redhat.com/api/lightwell/v0.1/openapi.json
+            bundleLabels: [lightwell]
+          - url: https://console.redhat.com/api/export/v1/openapi.json
+            bundleLabels: []
+          - url: https://console.redhat.com/api/ingress/v1/openapi.json
+            bundleLabels: []
       frontend:
         paths:
           - /apps/landing
