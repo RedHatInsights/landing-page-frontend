@@ -1,9 +1,10 @@
 import React from 'react';
 import App from '../App';
-import { IntlMessagesProvider, useChromeLocale } from '../i18n';
+import { useChromeLocale } from '@redhat-cloud-services/frontend-components/useChromeLocale';
+import { IntlMessagesProvider } from '../i18n';
 
 const AppRoot: React.FC<{ layoutType?: string }> = ({ layoutType }) => {
-  const locale = useChromeLocale();
+  const locale = useChromeLocale() ?? 'en';
   return (
     <IntlMessagesProvider locale={locale}>
       <App layoutType={layoutType} />

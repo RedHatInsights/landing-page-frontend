@@ -23,3 +23,17 @@ export const ScalprumComponent = ({ scope, module, layoutType }: any) => (
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 export const ScalprumProvider = ({ children }: any) => <>{children}</>;
+
+/**
+ * Stub for @scalprum/react-core's state hook.
+ *
+ * Imported transitively by @redhat-cloud-services/frontend-components's
+ * useChrome (the shared useChromeLocale hook calls it). Returns the shape
+ * FEC reads: state.api.chrome plus an initialized flag.
+ */
+export const useScalprum = () => ({
+  api: {
+    chrome: {},
+  },
+  initialized: true,
+});

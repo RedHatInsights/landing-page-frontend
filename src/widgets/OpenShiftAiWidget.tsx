@@ -1,6 +1,7 @@
 import React from 'react';
 import { defineMessages, useIntl } from 'react-intl';
-import { IntlMessagesProvider, useChromeLocale } from '../i18n';
+import { useChromeLocale } from '@redhat-cloud-services/frontend-components/useChromeLocale';
+import { IntlMessagesProvider } from '../i18n';
 
 import { SimpleServiceWidget } from './SimpleServiceWidget';
 
@@ -34,7 +35,7 @@ export const OpenShiftAiWidget: React.FunctionComponent = () => {
 };
 
 const OpenShiftAiWidgetEntry: React.FunctionComponent = () => {
-  const locale = useChromeLocale();
+  const locale = useChromeLocale() ?? 'en';
   return (
     <IntlMessagesProvider locale={locale}>
       <OpenShiftAiWidget />

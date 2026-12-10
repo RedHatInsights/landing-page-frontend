@@ -7,7 +7,8 @@ import {
 import { Gallery } from '@patternfly/react-core/dist/dynamic/layouts/Gallery';
 import { Link } from 'react-router-dom';
 import { defineMessages, useIntl } from 'react-intl';
-import { IntlMessagesProvider, useChromeLocale } from '../i18n';
+import { useChromeLocale } from '@redhat-cloud-services/frontend-components/useChromeLocale';
+import { IntlMessagesProvider } from '../i18n';
 
 import './ExploreCapabilities.scss';
 
@@ -204,7 +205,7 @@ export const ExploreCapabilities: React.FunctionComponent = () => {
 };
 
 const ExploreCapabilitiesEntry: React.FunctionComponent = () => {
-  const locale = useChromeLocale();
+  const locale = useChromeLocale() ?? 'en';
   return (
     <IntlMessagesProvider locale={locale}>
       <ExploreCapabilities />
