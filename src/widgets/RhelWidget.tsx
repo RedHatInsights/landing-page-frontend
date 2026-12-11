@@ -1,6 +1,7 @@
 import React from 'react';
 import { defineMessages, useIntl } from 'react-intl';
-import { IntlMessagesProvider, useChromeLocale } from '../i18n';
+import { useChromeLocale } from '@redhat-cloud-services/frontend-components/useChromeLocale';
+import { IntlMessagesProvider } from '../i18n';
 import { useFlag } from '@unleash/proxy-client-react';
 
 import { SimpleServiceWidget } from './SimpleServiceWidget';
@@ -44,7 +45,7 @@ export const RhelWidget: React.FunctionComponent = () => {
 };
 
 const RhelWidgetEntry: React.FunctionComponent = () => {
-  const locale = useChromeLocale();
+  const locale = useChromeLocale() ?? 'en';
   return (
     <IntlMessagesProvider locale={locale}>
       <RhelWidget />
